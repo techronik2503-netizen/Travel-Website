@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title>My Travel Site</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="logo">GoTrip</div>
+            <ul class="menu">
+                <li>home</li>
+                <li>packages</li>
+                <li>contact</li>
+            </ul>
+        </nav>
+        <section class="hero">
+            <h1>Explore the World</h1>
+            <p>Best travel packages at affordabe prices</p>
+            <button>View Packages</button>
+        </section>
+        <section class="packages">
+            <h2>Popular Packages</h2>
+            <div class="card-container">
+                <div class="card">
+                    <h3>Manali Trip</h3>
+                    <p>3 Days, 2 Nights</p>
+                    <p class="price">₹14,999</p>
+                    <button onclick="openForm('Manali Trip')">Book Now</button>
+                </div>
+                <div class="card">
+                    <h3>Goa Trip</h3>
+                    <p>4 Days, 3 Nights</p>
+                    <p class="price">₹14,999</p>
+                    <button onclick="openForm('Goa Trip')">Book Now</button>
+
+                </div>
+                <div class="card">
+                    <h3>Dubai Trip</h3>
+                    <p>5 Days, 4 Nights</p>
+                    <p class="price">₹49,999</p>
+                    <button onclick="openForm('Dubai Tour')">Book Now</button>
+
+                </div>
+            </div>
+        </section>
+        
+        <h1>Welcome to MY Travel Site</h1>
+        <p>Book your Dream trip</p>
+        <button>Book Now</button>
+        <div class="form-popup" id="bookingForm">
+  <div class="form-box">
+    <h2>Book Your Trip</h2>
+
+    <input type="text" id="packageName" placeholder="Package Name" readonly>
+
+<input type="text" id="userName" placeholder="Your Name">
+
+<input type="email" id="userEmail" placeholder="Email">
+
+<input type="number" id="peopleCount" placeholder="Number of People">
+
+<button onclick="saveBooking()">Submit</button>
+<button onclick="downloadExcel()">Download Bookings</button>
+
+  </div>
+</div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
